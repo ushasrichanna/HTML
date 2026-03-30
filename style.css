@@ -1,0 +1,172 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #d3238fb6;
+    color: white;
+}
+
+.nav-links a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.signup {
+    border: 1px solid white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #d3238f1b;
+}
+
+.search-box {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-box input {
+    padding: 10px;
+    width: 200px;
+    border: none;
+}
+
+.search-box button {
+    padding: 10px 20px;
+    background: #d3238fb6;
+    color: white;
+    border: none;
+}
+
+/* CATEGORIES */
+.categories {
+    padding: 40px;
+    text-align: center;
+    background-color: #d3238f1b;
+}
+
+.category-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* IMPORTANT */
+}
+
+.category {
+    padding: 20px;
+    width: 150px;
+    background-color: #d3238fb6;
+    color: white;
+}
+
+/* BUSINESS */
+.business {
+    padding: 40px;
+    background-color: #d3238f1b;
+}
+
+.business-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap; /* IMPORTANT */
+}
+
+.card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    width: 200px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #eee;
+}
+
+/* 📱 MOBILE RESPONSIVE CSS */
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .nav-links a {
+        margin: 0 10px;
+    }
+
+    /* HERO */
+    .hero {
+        padding: 40px 15px;
+    }
+
+    .search-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search-box input {
+        width: 90%;
+    }
+
+    .search-box button {
+        width: 50%;
+    }
+
+    /* CATEGORIES */
+    .category {
+        width: 80%;
+    }
+
+    /* BUSINESS */
+    .business-list {
+        justify-content:center;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top:0; left:0;
+    width:100%;
+    height:100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-box {
+    background: white;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+
+
+

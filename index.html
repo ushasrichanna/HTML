@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Review platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+<header class="navbar">
+    <h1 class="logo">Review Platform</h1>
+
+    <div class="nav-links">
+        <a href="#" onclick="handleReview()">Write a Review</a>
+        <a href="#" onclick="openLogin()">Login</a>
+        <a href="#" class="signup" onclick="openSignup()">Sign Up</a>
+    </div>
+</header>
+<!-- SIGNUP MODAL -->
+<div class="modal" id="signupModal">
+    <div class="modal-box">
+        <h2>Create Account</h2>
+
+        <input type="text" id="name" placeholder="Name" required><br><br>
+        <input type="email" id="email" placeholder="Email" required><br><br>
+        <input type="password" id="password" placeholder="Password" required><br><br>
+
+        <button onclick="signupUser()">Sign Up</button>
+        <button class="close-btn" onclick="closeSignup()">Close</button>
+    </div>
+</div>
+<!-- LOGIN MODAL -->
+<div class="modal" id="loginModal">
+    <div class="modal-box">
+        <h2>Login</h2>
+
+        <input type="email" id="loginEmail" placeholder="Email"><br><br>
+        <input type="password" id="loginPassword" placeholder="Password"><br><br>
+
+        <button onclick="loginUser()">Login</button>
+        <button class="close-btn" onclick="closeLogin()">Close</button>
+    </div>
+</div>
+<!-- REVIEW MODAL -->
+<div class="modal" id="reviewModal">
+    <div class="modal-box">
+        <h2>Write a Review</h2>
+
+        <input type="text" id="businessName" placeholder="Business Name"><br><br>
+        <textarea id="reviewText" placeholder="Your review"></textarea><br><br>
+
+        <button onclick="submitReview()">Submit</button>
+        <button class="close-btn" onclick="closeReview()">Close</button>
+    </div>
+</div>
+
+
+
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h2>Find the best businesses near you</h2>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search for restaurants, salons...">
+        <input type="text" placeholder="Location">
+        <button>Search</button>
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories">
+    <h3>Popular Categories</h3>
+
+    <div class="category-list">
+        <div class="category">🍔 Restaurants</div>
+        <div class="category">☕ Cafes</div>
+        <div class="category">💇 Salons</div>
+        <div class="category">🏥 Hospitals</div>
+    </div>
+</section>
+
+<!-- BUSINESSES -->
+<section class="business">
+    <h3>Popular Near You</h3>
+
+    <div class="business-list">
+        <div class="card">
+            <h4>Spicy Hub</h4>
+            <p>⭐⭐⭐⭐☆</p>
+            <p>Indian Restaurant</p>
+        </div>
+
+        <div class="card">
+            <h4>Coffee Corner</h4>
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>Cafe</p>
+        </div>
+
+        <div class="card">
+            <h4>Glow Salon</h4>
+            <p>⭐⭐⭐⭐☆</p>
+            <p>Beauty Salon</p>
+        </div>
+    </div>
+</section>
+<section class="reviews">
+    <h3>User Reviews</h3>
+    <div id="reviewList"></div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Review Platform</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
